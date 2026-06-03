@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Smart Voting System</title>
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    <nav>
+
+        <a href="{{ url_for('index') }}">
+            Home
+        </a>
+
+        <a href="{{ url_for('admin_login') }}">
+            Admin Login
+        </a>
+
+        <a href="{{ url_for('voter_login') }}">
+            Voter Login
+        </a>
+
+        <a href="{{ url_for('results') }}">
+            Results
+        </a>
+
+    </nav>
+
+    <div class="panel">
+
+        {% block content %}
+
+        {% endblock %}
+
+    </div>
+
+</body>
+</html>

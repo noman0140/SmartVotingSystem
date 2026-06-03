@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Welcome to Smart Voting System</h2>
+
+<p>Please choose an option:</p>
+
+<ul>
+
+    <li>
+        <a href="{{ url_for('admin_login') }}">
+            Admin Login
+        </a>
+    </li>
+
+    <li>
+        <a href="{{ url_for('voter_login') }}">
+            Voter Login
+        </a>
+    </li>
+
+    <li>
+        <a href="{{ url_for('results') }}">
+            View Results
+        </a>
+    </li>
+
+</ul>
+
+{% endblock %}

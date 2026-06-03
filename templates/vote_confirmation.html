@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Vote Confirmation</h2>
+
+<p>
+    Thank you! Your vote has been recorded successfully.
+</p>
+
+<a href="{{ url_for('results') }}">
+    View Results
+</a>
+
+{% endblock %}

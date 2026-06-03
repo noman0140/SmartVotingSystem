@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Voter Dashboard</h2>
+
+<form action="{{ url_for('cast_vote') }}"
+      method="POST">
+
+    {% for c in candidates %}
+
+    <div>
+
+        <input type="radio"
+               name="candidate_id"
+               value="{{ c.CandidateID }}"
+               required>
+
+        <strong>{{ c.Name }}</strong>
+
+        ({{ c.Party }}) - {{ c.Symbol }}
+
+    </div>
+
+    <br>
+
+    {% endfor %}
+
+    <button type="submit">
+        Submit Vote
+    </button>
+
+</form>
+
+{% endblock %}

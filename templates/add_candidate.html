@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Add Candidate</h2>
+
+<form action="{{ url_for('add_candidate') }}"
+      method="POST">
+
+    <label>Name</label>
+
+    <input type="text"
+           name="name"
+           required>
+
+    <label>Party</label>
+
+    <input type="text"
+           name="party"
+           required>
+
+    <label>Symbol</label>
+
+    <input type="text"
+           name="symbol"
+           required>
+
+    <button type="submit">
+        Add Candidate
+    </button>
+
+</form>
+
+{% endblock %}
